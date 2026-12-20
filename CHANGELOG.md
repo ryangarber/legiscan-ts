@@ -1,3 +1,9 @@
+## v3.0.3 (2026-12-20)
+
+### Other
+
+- bump dependencies ([9e2b089](https://github.com/ryangarber/legiscan-ts/commit/9e2b08928e1d54fb963997ca87a133c309b34eb9))
+
 ## v3.0.2 (2026-11-20)
 
 ### Other
